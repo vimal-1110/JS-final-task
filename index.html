@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Script</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="headss">
+        <h1 id="heads">Store</h1>
+    
+    </div>
+    <!-- Task 1: Product Search (Easy) -->
+    <!-- Add a search input. -->
+   <center> <input type="text" id="search" placeholder="Search Product"></center>
+
+    <!-- Task 2: Category Filter (Medium) -->
+<div id="filters">
+    <div class="category-menu">
+        <button class="category-btn" data-category="all">All</button>
+        <button class="category-btn" data-category="men's clothing">Men's clothing</button>
+        <button class="category-btn" data-category="women's clothing">Women's clothing</button>
+        <button class="category-btn" data-category="jewelery">Jewelery</button>
+        <button class="category-btn" data-category="electronics">Electronics</button>
+
+        <!--Task 3: Price Sorting (Medium) -->
+
+        <button id="lowToHigh">Low → High</button>
+        <button id="highToLow">High → Low</button>
+        <!-- <div></div>
+<div></div>
+<div></div>
+<div></div>
+<div></div>
+<div></div> -->
+        <div class="cartcount">
+            <h2>
+                Cart :
+                <span id="cartCount"> 0</span>
+            </h2>
+
+        </div>
+
+    </div>
+    </div>
+
+
+
+    <div class="api"></div>
+
+    <div id="modal">
+        <div class="modal-content">
+            <img id="modalImage" width="200">
+            <h2 id="modaltitle"></h2>
+            <p id="modalDescription"></p>
+            <h3 id="modalPrice"></h3>
+            <h4 id="modalRating"></h4>
+            <h4 id="modalCategory"></h4>
+        </div>
+    </div>
+
+
+    <div class="product_box">
+        <div class="cart_container">
+            <h2 id="grandTotal">
+                Grand Total:₹0
+            </h2>
+            <div id="cartItems"></div>
+
+
+        </div>
+    </div>
+    <script src="demo.js"></script>
+</body>
+
+</html>
